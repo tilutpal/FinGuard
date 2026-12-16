@@ -1,0 +1,47 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/*.csv
+database/*.db
+models/*.pkl
+models/*.joblib
+##This prevents Git from tracking large datasets, virtual environment files and generated files.
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/Raw/*
+data/raw/*
+data/processed/*
+
+# Generated database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Trained model files
+*.joblib
+*.pkl
+
+# Generated predictions
+fraud_predictions.csv
+
+# Power BI file containing imported data
+*.pbix
+
+# IDE settings
+.vscode/
+
+# Credentials and environment files
+.env
+.env.*
